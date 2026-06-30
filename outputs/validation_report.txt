@@ -1,0 +1,10 @@
+DiseaseSense AI Validation Report
+==================================================
+
+Rows : 7128
+Columns : 16
+
+Missing Values : 0
+Duplicate Records : 0
+
+Validation Status : PASSED
