@@ -1,0 +1,15 @@
+DiseaseSense AI Explainability Report
+
+Top Influential Features
+                          Feature      SHAP  Abs_SHAP
+3            Previous_Month_Cases -4.979498  4.979498
+0                     Rainfall_mm -2.558062  2.558062
+1                   Temperature_C  0.924526  0.924526
+4             Season_Post-Monsoon  0.769115  0.769115
+2              Environmental_Risk  0.116746  0.116746
+9        Temperature_Category_Hot -0.089135  0.089135
+8      Rainfall_Category_Moderate -0.081532  0.081532
+10  Temperature_Category_Moderate -0.068700  0.068700
+7           Rainfall_Category_Low -0.006513  0.006513
+5                   Season_Summer -0.005405  0.005405
+6                   Season_Winter  0.004848  0.004848
