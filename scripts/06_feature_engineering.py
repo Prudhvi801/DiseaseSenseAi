@@ -161,19 +161,6 @@ df["Previous_Month_Cases"] = (
 )
 
 
-# -------------------------
-# Growth Rate
-# -------------------------
-
-df["Growth_Rate"] = (
-
-    df["Dengue_Cases"]
-
-    -
-
-    df["Previous_Month_Cases"]
-
-)
 
 
 # -------------------------

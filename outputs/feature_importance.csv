@@ -1,0 +1,12 @@
+Feature,Importance
+Rainfall_mm,0.5674282197861473
+Previous_Month_Cases,0.26338614216798895
+Environmental_Risk,0.08256919104035644
+Temperature_C,0.06881626132680879
+Season_Post-Monsoon,0.013477489525711447
+Temperature_Category_Moderate,0.0023627996315060905
+Season_Summer,0.0006077339207312907
+Season_Winter,0.0005861260318766373
+Temperature_Category_Hot,0.00032332394067564776
+Rainfall_Category_Moderate,0.00023351737191038406
+Rainfall_Category_Low,0.0002091952562869074

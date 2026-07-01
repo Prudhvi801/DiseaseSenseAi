@@ -1,3 +1,2 @@
-Prediction Time,Predicted Cases,Risk Level,Rainfall (mm),Temperature (°C),Environmental Risk,Previous Cases
-30-06-2026 22:08,45.38,Medium,220.0,28.0,520,45
-30-06-2026 22:14,45.38,Medium,220.0,28.0,520,45
+Prediction Time,Predicted Cases,Risk Level,Confidence (%),Rainfall,Temperature,Environmental Risk,Previous Cases
+01-07-2026 20:15,48.33,Medium,60.0,220.0,28.0,520,45
